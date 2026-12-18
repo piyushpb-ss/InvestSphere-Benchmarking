@@ -1,6 +1,6 @@
 # InvestSphere Benchmark
 
-A benchmark of AI analytics platforms on an institutional-investment use case: a pension fund's private-markets and total-plan reporting. This repo holds the test setup, the raw outputs from each platform and, in time, the comparison results.
+A benchmark of AI analytics platforms on an institutional-investment use case: private-markets and total-plan reporting. This repo holds the test setup, the raw outputs from each platform and, in time, the comparison results.
 
 ## Platforms compared
 
@@ -11,7 +11,7 @@ A benchmark of AI analytics platforms on an institutional-investment use case: a
 
 ## What we did
 
-1. **Data** – We took anonymized investment data for a pension fund (plans such as KIPKH, KIDKL, AIBF and EXXTX) and loaded it into a **Databricks catalog**, `ssai_staging`.
+1. **Data** – We took anonymized investment data and loaded it into a **Databricks catalog**, `ssai_staging`.
 2. **Access** – Both platforms were given access to that same catalog, so each worked from the same source data.
 3. **Questions** – We prepared **8 questions** covering commitments and NAV, period returns against a benchmark, private equity multiples, IRR and look-through holdings.
 4. **Runs** – Each question was run on both platforms.
@@ -38,12 +38,7 @@ All source data is available here: **[InvestSphere Anonymized Data](https://grow
 
 The tables are too large to store in this repo, so they are kept in that shared folder instead. If the link asks you to sign in, request access from the Spheresmith team.
 
-The data is anonymized: plan, fund, manager and company names are generated, and the benchmark series are labelled by number (for example, ACWI is `Benchmark 3893`).
-
-Use these tables to check any figure in an output against the source data. Note that the two platforms refer to the tables differently in their reports:
-
-- **Claude's reports** use the source table names in `ssai_staging.ucinvest_anonymize`, for example `solovis_investments`, `solovis_snapshot`, `solovis_asset_class_monthly_perf`, `burgiss_holdings`, `burgiss_entity_characteristics` and `time_series`.
-- **Spheresmith's reports** use anonymized table aliases in `ssai_staging.ucinvest_anonymized`, such as `dataset_b` to `dataset_i`, alongside `time_series`.
+Use these tables to check any figure in an output against the source data. The two platforms name the tables differently in their reports, so match tables by their columns rather than their names.
 
 ## Claude skill (Gold)
 
