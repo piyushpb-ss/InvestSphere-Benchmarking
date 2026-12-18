@@ -72,9 +72,7 @@ Notes:
 ```
 .
 ├── README.md
-├── docs/                               # Supporting documents
-│   ├── Claude Gold/
-│   └── Spheresmith Output/
+├── docs/                               # Supporting documents (empty for now)
 ├── skills/
 │   └── claude skills/
 │       └── Gold_V5_16-12.zip           # Claude Gold skill package (see above)
